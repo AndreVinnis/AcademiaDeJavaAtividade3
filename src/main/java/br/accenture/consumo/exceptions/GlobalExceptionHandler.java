@@ -1,8 +1,8 @@
 package br.accenture.consumo.exceptions;
 
 import br.accenture.consumo.dto.StandardError;
+import io.swagger.v3.oas.annotations.Hidden;
 import jakarta.servlet.http.HttpServletRequest;
-import org.hibernate.ObjectNotFoundException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.MethodArgumentNotValidException;
@@ -13,6 +13,7 @@ import java.util.stream.Collectors;
 
 // Autor: André Vinícius Barros Macambira
 @RestControllerAdvice
+@Hidden
 public class GlobalExceptionHandler {
 
     @ExceptionHandler(MethodArgumentNotValidException.class)
